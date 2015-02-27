@@ -21,16 +21,27 @@ Scenario: login with new password<br>
 <hr>
 
 Feature: Add user <br>
-	As a volunteer organizer, in order to manage my volunteers, I would like to be able to add a volunteer's information <br>
-
-Given I am on the Volunteer management page<br>
+As a volunteer organizer, in order to manage my volunteers, I would like to be able to add a volunteer's information <br>
 
 Scenario: add a user to be a volunteer<br>
-	When I click on the 'add' button<br>
-	And I fill in the user information<br>
-	And I click on the 'submit' button<br>
-	Then I should see the user in my database<br>
-	And I should see the user on my Volunteering management page<br>
+Given I am on the Volunteer management page<br>
+When I click on the 'add' button<br>
+And I fill in the user information<br>
+And I click on the 'submit' button<br>
+Then I should see the user in my database<br>
+And I should see the user on my Volunteering management page<br>
+
+<hr>
+
+Feature: Admin site template
+
+As an administrator, in order to manage the surveys, I would like to navigate to administration pages <br>
+
+Scenario: see admin options <br>
+Given I am logged in as an admin <br>
+Then I should see a link to the "Edit forms" page<br>
+And I should see a link to the "Edit users" page<br>
+And I should see a link to the "Survey statistics" page <br>
 
 <hr>
 Feature: Choosing form<br>
