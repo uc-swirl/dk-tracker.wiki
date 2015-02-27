@@ -42,6 +42,7 @@ Then I should see list of forms<br>
 And I can click on one of the forms<br>
 Then I am on the page to fill in the form we choose<br>
 
+<hr>
 
 Feature: Make a new form template<br>
 
