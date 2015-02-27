@@ -1,10 +1,11 @@
+Feature: Password reset
 
-	As a volunteer, in order to always have access to my account, I would like to be able to reset my password. <br>
+As a volunteer, in order to always have access to my account, I would like to be able to reset my password. <br>
 Background: user has created username and password and security questions <br>
 	| username    | password | Question_1       | Answer_1 | Question_2          | Answer_2 |<br>
 	| DK_tracking | dkdk15   | What is my name? | DK       | What are you doing? | Tracking |<br>
 
-	And I am on Reset Password Page<br>
+And I am on Reset Password Page<br>
 
 Scenario: change password with security questions<br>
 	Given I filled in the information on the page<br>
