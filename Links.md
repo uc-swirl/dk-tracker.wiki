@@ -4,4 +4,4 @@
 <br>
 To add: <br>
 Heroku <br>
-to add: `git remote add git@heroku.com:peaceful-fortress-4625.git`
+`git remote add git@heroku.com:peaceful-fortress-4625.git`
