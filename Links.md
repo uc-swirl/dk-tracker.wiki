@@ -3,4 +3,5 @@
 [Code climate](https://codeclimate.com/github/uc-swirl/dk-tracker) <br>
 <br>
 To add: <br>
-Heroku 
+Heroku <br>
+to add: `git remote add git@heroku.com:peaceful-fortress-4625.git`
