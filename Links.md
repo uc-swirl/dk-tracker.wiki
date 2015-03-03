@@ -4,4 +4,4 @@
 <br>
 To add: <br>
 [Heroku site](https://peaceful-fortress-4625.herokuapp.com/)<br>
-`git remote add git@heroku.com:peaceful-fortress-4625.git`
+`git remote add git@heroku.com:dk-tracker.git`
